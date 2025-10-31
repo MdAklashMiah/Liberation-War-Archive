@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  margin-top: 70px;
+  background-color: #fdfdfd;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+.hero {
+  background-image: url(/images/hero.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 60vh;
+  opacity: 80%;
+}
+.hero .container {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 8px;
+}
+footer {
+  font-size: 0.9rem;
+}
+
+#documents{
+    padding: 100px 0;
+}
+
+#documents .card{
+    height: 400px;
+}
+
+.docs-image{
+    max-height: 250px;
+}
+
+/* ===== Homepage Photograph Section ===== */
+.photo-card {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.photo-card img {
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.photo-card img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+#photographs .btn {
+  transition: all 0.3s ease;
+}
+
+#photographs .btn:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.contact-form{
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+
